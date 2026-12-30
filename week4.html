@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<title>counter</title>
+<style>
+button{
+background: #00766c;
+color: white;
+padding: 10px 20px;
+}
+</style>
+<body>
+<p id="score">0</p>
+<button id="add">add 1</button>
+<script>
+const score = document.getElementById("score");
+const button = document.getElementById("add");
+let count = 0;
+function addOne() {
+count = count + 1;
+score.textContent = count;
+}
+button.addEventListener("click",addOne);
+</script>
+</body>
+</html>
